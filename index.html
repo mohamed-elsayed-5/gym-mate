@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>MIDO LIFT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <div class="app-container home-screen">
+
+    <header class="home-header">
+      <div class="logo-mark">ML</div>
+      <div class="header-text">
+        <p class="header-sub">MIDO LIFT</p>
+        <h1 class="header-title">SELECT<br>YOUR<br>SESSION.</h1>
+      </div>
+    </header>
+
+    <div class="date-strip">
+      <span id="dateDisplay"></span>
+      <span class="date-dot">●</span>
+      <span>READY TO TRAIN</span>
+    </div>
+
+    <nav class="split-grid">
+      <button class="split-btn" onclick="selectWorkout('Push')" data-tag="CHEST · SHOULDERS · TRIS">
+        <span class="btn-label">PUSH</span>
+        <span class="btn-tag">CHEST · SHOULDERS · TRIS</span>
+        <span class="btn-arrow">→</span>
+      </button>
+      <button class="split-btn" onclick="selectWorkout('Pull')" data-tag="BACK · BICEPS · REAR DELTS">
+        <span class="btn-label">PULL</span>
+        <span class="btn-tag">BACK · BICEPS · REAR DELTS</span>
+        <span class="btn-arrow">→</span>
+      </button>
+      <button class="split-btn" onclick="selectWorkout('Legs')" data-tag="QUADS · HAMS · GLUTES · CALVES">
+        <span class="btn-label">LEGS</span>
+        <span class="btn-tag">QUADS · HAMS · GLUTES · CALVES</span>
+        <span class="btn-arrow">→</span>
+      </button>
+      <button class="split-btn split-btn--upper" onclick="selectWorkout('Upper')" data-tag="FULL UPPER BODY">
+        <span class="btn-label">UPPER</span>
+        <span class="btn-tag">FULL UPPER BODY</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </nav>
+
+    <footer class="home-footer">
+      <span>PPL SPLIT</span>
+      <span class="footer-dot">·</span>
+      <span>TRACK · PROGRESS · DOMINATE</span>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const d = new Date();
+    document.getElementById('dateDisplay').textContent =
+      d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }).toUpperCase();
+  </script>
+</body>
+</html>
